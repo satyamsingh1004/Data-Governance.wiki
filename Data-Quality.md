@@ -1,0 +1,1 @@
+* Data quality has many dimensions, including completeness, accuracy, validity, and consistency.
