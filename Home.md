@@ -1,4 +1,4 @@
-### key principles of data governance:
+### key principles of data governance
 * Strategy and Planning: Developing a comprehensive data governance strategy aligned with business objectives.
 * Accountability: Clearly defined roles and responsibilities for data management ensure that individuals are responsible for data quality, security, and compliance.  
 * Data Quality: Implementing processes and controls
