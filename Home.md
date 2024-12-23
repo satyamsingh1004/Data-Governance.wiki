@@ -10,3 +10,5 @@
 Glossary terms provide critical business context to your data assets and also apply policies that determine how your data should be managed, governed, and made discoverable for use.
 
 Glossary terms are individual concepts that define the business, processes, and systems used in an organization.
+
+OKRs (objectives and key results) in Microsoft Purview are trackable business objectives tied to governance domains and data products to emphasize the value of business data.
