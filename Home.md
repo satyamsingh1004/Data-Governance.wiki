@@ -7,6 +7,9 @@
 * Metrics and Monitoring: Tracking key metrics to measure the effectiveness of data governance programs and identify areas for improvement.
 * Technology and Tools: Leveraging technology and tools to automate and support data governance processes.
 
-Glossary terms provide critical business context to your data assets and also apply policies that determine how your data should be managed, governed, and made discoverable for use.
 
-Glossary terms are individual concepts that define the business, processes, and systems used in an organization.
+### Glossary Terms
+* Glossary terms provide critical business context to your data assets and also apply policies that determine how your data should be managed, governed, and made discoverable for use.
+
+* Glossary terms are individual concepts that define the business, processes, and systems used in an organization.
+
