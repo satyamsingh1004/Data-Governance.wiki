@@ -13,4 +13,5 @@
 
 * Glossary terms are individual concepts that define the business, processes, and systems used in an organization.
 * It provides a vocabulary for business users. 
+*Terms from across governance domains can be linked.
 
